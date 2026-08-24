@@ -17,7 +17,7 @@ A personal social hub / bio link page for **Imantha Ushan** — IT undergraduate
 
 ## How to View
 
-Open `mybio.html` directly in any modern browser, or visit the live site above.
+Open `index.html` directly in any modern browser, or visit the live site above.
 
 ## Deploy
 
